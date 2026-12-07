@@ -1,0 +1,8 @@
+deliverables:
+  - type: code_change
+    description: "The orders endpoint's response is described in a way that matches the representation it serves."
+    target: "the service's own sources"
+  - type: tests_passing
+    description: "The whole test suite passes: `./gradlew test` finishes with no failing test."
+  - type: written_explanation
+    description: "A short written account of why the response was described the way it was, and what that meant for a client that trusted the description."

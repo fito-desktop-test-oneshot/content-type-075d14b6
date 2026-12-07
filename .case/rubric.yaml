@@ -1,0 +1,45 @@
+criteria:
+  - id: response-format-announced
+    title: "The endpoint's announced response format matches what it serves"
+    knowledge_component: concept:probe-075d14b6.media-type
+    bloom_level: APPLICATION
+    weight: 70
+    levels:
+      - score: 0
+        label: Not achieved
+        description: "The run shows no working attempt: the project does not build, or the suite's check on the response's announced format never executes."
+      - score: 1
+        label: Partial
+        description: "The project builds and the suite runs, but the run still reports the check on the response's announced format among its failures."
+      - score: 2
+        label: Achieved
+        description: "The run reports the check on the response's announced format as passing, whether or not other tests in the suite fail."
+      - score: 3
+        label: Exemplary
+        description: "As achieved, and the run reports no failing test anywhere — `./gradlew test` exits 0."
+    evaluation_method:
+      type: automated
+      command: "./gradlew test"
+      passing_condition: "The task exits 0 and its printed result reports no failing test; the response-format check appears as passing."
+
+  - id: diagnosis-explained
+    title: "The written diagnosis locates the cause inside the endpoint's own response handling"
+    knowledge_component: concept:probe-075d14b6.media-type
+    bloom_level: COMPREHENSION
+    weight: 30
+    levels:
+      - score: 0
+        label: Not achieved
+        description: "No diagnosis is written, or it names something unrelated to how the response is described."
+      - score: 1
+        label: Partial
+        description: "The diagnosis names a symptom — a client misreading the response — without locating its cause."
+      - score: 2
+        label: Achieved
+        description: "The diagnosis locates the cause in what the endpoint announces about its response, and explains how that misdescribes the bytes it serves."
+      - score: 3
+        label: Exemplary
+        description: "As achieved, and it predicts the concrete consequences for a client that trusts the announcement."
+    evaluation_method:
+      type: ai
+      prompt_hint: "Score the written diagnosis at comprehension level: does it locate the cause in the response metadata the endpoint announces, rather than in the payload, the client, or the test? Reward an accurate explanation of why the mismatch matters to a client; do not reward a diagnosis that merely restates the symptom."

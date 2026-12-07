@@ -1,0 +1,3 @@
+# Greenfield case: the starter source does not exist yet. This list is finalized against the
+# real tree at the post-source re-generate, once the source work is built.
+artifacts: []

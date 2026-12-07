@@ -1,0 +1,5 @@
+# The starting condition is a contract for the source work to realize, not an observation of a
+# tree that does not exist yet. Verified against the built tree at the post-source re-generate.
+failing_tests:
+  - "ContentTypeTest > answers with a JSON media type"
+build_status: failing

@@ -1,0 +1,3 @@
+branch: case/solution-v1.0.0
+visibility: post_completion
+notes: "Exemplar branch: the orders endpoint's announced response format repaired so it matches the JSON body it serves, with the suite green."

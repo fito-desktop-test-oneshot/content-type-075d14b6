@@ -1,0 +1,9 @@
+questions:
+  - id: response-format-field
+    type: short_answer
+    prompt: "Name the part of a response that states the format of the body it carries, and say what a client that trusts it does with it."
+    knowledge_components: [concept:probe-075d14b6.media-type]
+    bloom_level: KNOWLEDGE
+    evaluation:
+      method: ai
+      prompt_hint: "Award a correct answer that names the response's media type / Content-Type field and says that a client selects its parser from it. Accept either the field name or the concept name; do not require both."

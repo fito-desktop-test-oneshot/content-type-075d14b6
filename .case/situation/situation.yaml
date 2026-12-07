@@ -1,0 +1,10 @@
+documents:
+  - file: 01_intro.md
+    title: "The orders endpoint and its failing check"
+    format: prose
+  - file: 02_ticket.md
+    title: "Ticket OPS-4412 — the orders feed arrives as plain text"
+    format: ticket
+  - file: 03_test_output.md
+    title: "The service's test run as it stands"
+    format: log_output

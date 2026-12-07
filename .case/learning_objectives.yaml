@@ -1,0 +1,5 @@
+learning_objectives:
+  - knowledge_component: concept:probe-075d14b6.media-type
+    bloom_level: APPLICATION
+    description: "Repair an endpoint whose response is announced inaccurately, so what the server states about its response matches the representation it actually serves."
+    weight: primary
